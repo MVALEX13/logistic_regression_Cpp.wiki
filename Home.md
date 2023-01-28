@@ -6,11 +6,13 @@ The model of the logistic regression follow the equation : θ0 + θ1*x1 + θ2*x2
 
 The optimization figures displayed in real time.
 
-The computation of the optimization is realized in C++ and the displaying of the graphs are done using python because it's way simpler.
+The computation of the optimization is realized in C++ and the displaying of the graphs are done using python because... it's way simpler 🙂 .
 
 the optimization graphs after 380 iterations
 ![image](https://user-images.githubusercontent.com/82118574/215275046-7ad4898a-73bb-48dd-90da-d28b87edbeee.png)
 
 the optimization graphs after 1400 iterations
 ![image](https://user-images.githubusercontent.com/82118574/215274107-c97c7aec-acc3-475d-9e56-9fe7fb75138f.png)
+
+
 
